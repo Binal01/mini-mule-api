@@ -9,6 +9,7 @@ http://www.mulesoft.org/schema/mule/http http://www.mulesoft.org/schema/mule/htt
 	</http:listener-config>
 	<flow name="hello-muleoft-apiFlow" doc:id="7673fbdc-a0a3-4584-a715-9ae1146fb63f" >
 		<http:listener doc:name="Listener" doc:id="0d8e00b3-90e4-414a-9b24-8b57a9185fc4" config-ref="HTTP_Listener_config" path="/hello"/>
+		<logger level="INFO" doc:name="Logger" doc:id="1ad463e5-f739-460b-b368-f128620d0871" message="logger added"/>
 		<set-payload value='#["hello mule"]' doc:name="Set Payload" doc:id="40b10930-f4e3-47f8-9d93-95c38fa810bb" />
 	</flow>
 </mule>
